@@ -16,10 +16,10 @@ def coletar(args):
     ok = erros = 0
     for it in itens[: args.limite or None]:
         try:
-            bruto = bcb.detalhe(it["tipo"], it["numero"])
+            rota, bruto = bcb.detalhe(it["tipo"], it["numero"])
             if not bruto:
                 raise RuntimeError("sem conteúdo")
-            caminho, md = converter_norma(bruto, it["tipo"], it["numero"])
+            caminho, md = converter_norma(bruto, it["tipo"], it["numero"], rota)
             destino = saida / caminho
             destino.parent.mkdir(parents=True, exist_ok=True)
             destino.write_text(md, encoding="utf-8")
@@ -44,7 +44,8 @@ def sondar(args):
         print("linha bruta:", json.dumps(linhas[0], ensure_ascii=False)[:1500])
     for it in [bcb.item_busca(r) for r in linhas[:3]]:
         print("item:", it)
-        bruto = bcb.get_json(bcb.url_detalhe(it["tipo"], it["numero"]))
+        rota, bruto = bcb.detalhe(it["tipo"], it["numero"])
+        print("rota:", rota)
         (d / f"detalhe-{it['numero']}.json").write_text(json.dumps(bruto, ensure_ascii=False, indent=1), encoding="utf-8")
         t = json.dumps(bruto, ensure_ascii=False)
         print("detalhe bruto:", t[:2500], "..." if len(t) > 2500 else "")

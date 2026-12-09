@@ -17,8 +17,10 @@ import urllib.request
 
 BASE = "https://www.bcb.gov.br"
 URL_BUSCA = BASE + "/api/search/app/normativos/buscanormativos"
-URL_DETALHE = BASE + "/api/conteudo/app/normativos/exibenormativo"
-URL_PAGINA = BASE + "/estabilidadefinanceira/exibenormativo?tipo={tipo}&numero={numero}"
+# Normas (resoluções, circulares...) ficam em "exibenormativo"; comunicados e atos, em "exibeoutrasnormas".
+ROTAS = ("exibenormativo", "exibeoutrasnormas")
+URL_DETALHE = BASE + "/api/conteudo/app/normativos/{rota}"
+URL_PAGINA = BASE + "/estabilidadefinanceira/{rota}?tipo={tipo}&numero={numero}"
 CABECALHOS = {"User-Agent": "bcb.md/0.1", "Accept": "application/json"}
 POR_PAGINA = 100
 
@@ -63,8 +65,8 @@ def url_busca(data_inicio, data_fim, inicio=0, linhas=POR_PAGINA):
     return URL_BUSCA + "?" + urllib.parse.urlencode(q, quote_via=urllib.parse.quote)
 
 
-def url_detalhe(tipo, numero):
-    return URL_DETALHE + "?" + urllib.parse.urlencode({"p1": tipo, "p2": numero}, quote_via=urllib.parse.quote)
+def url_detalhe(tipo, numero, rota=ROTAS[0]):
+    return URL_DETALHE.format(rota=rota) + "?" + urllib.parse.urlencode({"p1": tipo, "p2": numero}, quote_via=urllib.parse.quote)
 
 
 def numero_limpo(v):
@@ -102,11 +104,10 @@ def buscar(data_inicio, data_fim, pausa=0.5):
 
 
 def detalhe(tipo, numero):
-    """Devolve o dicionário bruto da norma (com o HTML do texto) ou None."""
-    d = get_json(url_detalhe(tipo, numero))
-    if not d:
-        return None
-    lista = campo(d, "conteudo", "Conteudo", "conteudos", padrao=None)
-    if isinstance(lista, list):
-        return lista[0] if lista else None
-    return d
+    """Devolve (rota, dicionário bruto da norma com o HTML do texto) ou (None, None)."""
+    for rota in ROTAS:
+        d = get_json(url_detalhe(tipo, numero, rota))
+        lista = campo(d or {}, "conteudo", "Conteudo", "conteudos", padrao=None)
+        if isinstance(lista, list) and lista:
+            return rota, lista[0]
+    return None, None

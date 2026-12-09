@@ -15,6 +15,8 @@ PASTAS = {
     "Instrução Normativa BCB": "instrucao-normativa-bcb",
     "Comunicado": "comunicado",
     "Resolução": "resolucao",
+    "Ato de Diretor": "ato-de-diretor",
+    "Ato do Presidente": "ato-do-presidente",
 }
 
 
@@ -26,7 +28,7 @@ def _limpo(s):
     return " ".join(unescape(re.sub(r"<[^>]+>", "", str(s or ""))).split())
 
 
-def converter_norma(bruto, tipo, numero):
+def converter_norma(bruto, tipo, numero, rota="exibenormativo"):
     """Devolve (caminho_relativo, texto_md)."""
     data = str(campo(bruto, "Data", "data", "DataTexto"))[:10]
     titulo = _limpo(campo(bruto, "Titulo", "title")) or f"{tipo} nº {numero}"
@@ -43,7 +45,7 @@ def converter_norma(bruto, tipo, numero):
         "revogada": _bool(campo(bruto, "Revogado", "revogado", padrao="false")),
         "cancelada": _bool(campo(bruto, "Cancelado", "cancelado", padrao="false")),
         "atualizado_em": str(campo(bruto, "AtualizadoEm", "Modified", "dataAtualizacao"))[:10],
-        "url": URL_PAGINA.format(tipo=urllib.parse.quote(tipo), numero=numero),
+        "url": URL_PAGINA.format(rota=rota, tipo=urllib.parse.quote(tipo), numero=numero),
         "fonte": "Banco Central do Brasil - Busca de Normas",
     }
     corpo = [f"# {titulo}", ""]
