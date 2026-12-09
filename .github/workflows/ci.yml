@@ -1,0 +1,53 @@
+name: Testes
+
+on:
+  pull_request:
+  push:
+    branches: [main, "claude/**"]
+  workflow_dispatch:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest -q
+
+  # Teste com dados reais: consulta a Busca de Normas do BCB e converte um mês, sem publicar nada.
+  sonda:
+    runs-on: ubuntu-latest
+    if: github.event_name != 'push' || github.ref != 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Acesso ao site do BCB
+        run: |
+          for U in "https://www.bcb.gov.br/estabilidadefinanceira/buscanormas" \
+                   "https://www.bcb.gov.br/api/search/app/normativos/buscanormativos?querytext=ContentType:normativo%20AND%20contentSource:normativos&rowlimit=2&startrow=0" ; do
+            echo "== $U"
+            curl -sSL -A "bcb.md/0.1" -o r.out -w "HTTP %{http_code}, %{size_download} bytes, %{content_type}\n" "$U" || true
+            head -c 800 r.out; echo
+          done
+      - name: Respostas brutas (busca e 3 normas)
+        if: always()
+        run: python -m bcb_md sondar --de 2026-11-01 --ate 2026-11-30 --saida sonda
+      - name: Converter novembro/2026
+        if: always()
+        run: |
+          python -m bcb_md coletar --de 2026-11-01 --ate 2026-11-30 --saida dados
+          echo "Arquivos .md: $(find dados -name '*.md' | wc -l)"; du -sh dados || true
+          find dados -name '*.md' | awk -F/ '{print $2}' | sort | uniq -c
+          find dados -name '*.md' | head -3 | xargs -I{} sh -c 'echo "=== {}"; head -c 3000 "{}"; echo'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sonda-bcb
+          path: |
+            sonda/
+            dados/
