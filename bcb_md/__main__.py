@@ -41,10 +41,13 @@ def sondar(args):
     print("chaves da busca:", list((busca or {}).keys())[:20], "| total:", bcb.campo(busca or {}, "TotalRows", "totalRows"))
     if linhas:
         print("chaves de uma linha:", sorted(linhas[0].keys()))
+        print("linha bruta:", json.dumps(linhas[0], ensure_ascii=False)[:1500])
     for it in [bcb.item_busca(r) for r in linhas[:3]]:
         print("item:", it)
         bruto = bcb.get_json(bcb.url_detalhe(it["tipo"], it["numero"]))
         (d / f"detalhe-{it['numero']}.json").write_text(json.dumps(bruto, ensure_ascii=False, indent=1), encoding="utf-8")
+        t = json.dumps(bruto, ensure_ascii=False)
+        print("detalhe bruto:", t[:2500], "..." if len(t) > 2500 else "")
     return 0
 
 

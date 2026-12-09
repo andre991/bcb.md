@@ -41,3 +41,10 @@ def test_item_busca_tolerante():
 def test_urls():
     assert "datetime(2026-01-01)" in urllib.parse.unquote(url_busca("2026-01-01", "2026-01-31"))
     assert url_detalhe("Resolução CMN", "5200").endswith("p1=Resolu%C3%A7%C3%A3o%20CMN&p2=5200")
+
+
+def test_numero_limpo():
+    from bcb_md.bcb import numero_limpo
+    assert numero_limpo("46214.0000000000") == "46214"
+    assert numero_limpo("5.123") == "5123"
+    assert numero_limpo("707") == "707"

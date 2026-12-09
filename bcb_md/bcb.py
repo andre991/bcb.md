@@ -9,6 +9,7 @@ Como não são documentadas, os campos são lidos de forma tolerante (vários no
 sonda da CI guarda as respostas brutas para conferência.
 """
 import json
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -66,11 +67,19 @@ def url_detalhe(tipo, numero):
     return URL_DETALHE + "?" + urllib.parse.urlencode({"p1": tipo, "p2": numero}, quote_via=urllib.parse.quote)
 
 
+def numero_limpo(v):
+    """'46214.0000000000' -> '46214'; '5.123' -> '5123'; 'A-12' fica como está."""
+    s = str(v).strip()
+    if re.fullmatch(r"\d+[.,]0+", s):
+        return re.split(r"[.,]", s)[0]
+    return s.replace(".", "") if re.fullmatch(r"\d{1,3}(\.\d{3})+", s) else s
+
+
 def item_busca(row):
     """Normaliza uma linha da busca em {tipo, numero, data, titulo, assunto}."""
     return {
         "tipo": campo(row, "TipodoNormativoOWSCHCS", "tipoNormativo", "Tipo"),
-        "numero": str(campo(row, "NumeroOWSNMBR", "numero", "Numero")).replace(".", "").split(",")[0],
+        "numero": numero_limpo(campo(row, "NumeroOWSNMBR", "numero", "Numero")),
         "data": str(campo(row, "data", "Data1OWSDATE", "Data", "RefinableDate00"))[:10],
         "titulo": campo(row, "title", "Titulo"),
         "assunto": campo(row, "AssuntoNormativoOWSMTXT", "assunto", "Assunto"),
