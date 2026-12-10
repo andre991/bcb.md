@@ -1,0 +1,18 @@
+---
+id: "comunicado-31747"
+tipo: "Comunicado"
+numero: "31747"
+titulo: "Comunicado N° 31.747"
+data_publicacao: "2018-03-08"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Banco CSF S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31747"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 31.747
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Banco CSF S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal DCI – Diário Comércio, Indústria & Serviços, nos dias 21 e 22 de dezembro de 2017. "DECLARAÇÃO DE PROPÓSITO MARCO APARECIDO DE OLIVEIRA, CPF nº 068.212.018-97 e RG n.º 19.889.080. DECLARA sua intenção de exercer cargo de administração no Banco CSF S.A. e que preenche as condições estabelecidas no art. 2º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012. ESCLARECE que, nos termos da regulamentação em vigor, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL - Departamento de Organização do Sistema Financeiro – Deorf Av. Paulista, nº 1804 – 5º andar – São Paulo – SP, CEP 01310-922." _ _Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.

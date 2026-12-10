@@ -1,0 +1,18 @@
+---
+id: "comunicado-31766"
+tipo: "Comunicado"
+numero: "31766"
+titulo: "Comunicado N° 31.766"
+data_publicacao: "2018-03-14"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Haitong Banco de Investimento do Brasil S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31766"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 31.766
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Haitong Banco de Investimento do Brasil S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal Valor Econômico, nos dias 6 e 7 de março de 2018. **"**DECLARAÇÃO DE PROPÓSITO WU MIN portador do Passaporte nº PE0989897. DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012 (Circular nº 3.611, de 2012, art.1º, IX), sua intenção de exercer cargos de administração no(a) HAITONG BANCO DE INVESTIMENTO DO BRASIL S.A. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro – DEORF Gerência Técnica de São Paulo Av. Paulista, 1804 – Térreo Caixa Postal 1964 Bela Vista – São Paulo – SP – CEP 01310-922 Processo nº 124377 São Paulo, 13 de março de 2018 HAITONG BANCO DE INVESTIMENTO DO BRASIL S.A.**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.
