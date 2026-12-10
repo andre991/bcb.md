@@ -1,0 +1,22 @@
+---
+id: "comunicado-42143"
+tipo: "Comunicado"
+numero: "42143"
+titulo: "Comunicado N° 42.143"
+data_publicacao: "2024-09-17"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42143"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 42.143
+
+> **Ementa:** Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento.
+
+Divulgamos que as pessoas físicas abaixo identificadas pretendem participar do controle da sociedade abaixo especificada: Nome da instituição: Pagbrasil Instituição de Pagamento Ltda. CNPJ: 55.251.092/0001-74. Local da sede: Porto Alegre/RS. Controladores Diretos/Finais: - Alex Pato Hoffmann, CPF 707.689.000-34; e - Ralf Peter Germer, CPF 147.082.398- 58.
+
+2. Eventuais objeções à participação das pessoas acima referidas no controle da Pagbrasil Instituição de Pagamento Ltda. acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que os pretensos controladores tem, na forma da legislação em vigor, o direito de ter vistas do processo. Protocolo Digital (disponível na página do Banco Central do Brasil na internet) Preencher o campo "Número do Processo Administrativo Eletrônico - PE" com PE 271109. Selecionar, no campo "Assunto": Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB Selecionar, no campo "Destino": Deorf /DIFIN
+
+Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro

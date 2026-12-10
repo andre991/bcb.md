@@ -1,0 +1,22 @@
+---
+id: "comunicado-41525"
+tipo: "Comunicado"
+numero: "41525"
+titulo: "Comunicado N° 41.525"
+data_publicacao: "2024-04-22"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41525"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 41.525
+
+> **Ementa:** Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+
+Conforme previsto na regulamentação vigente, divulgo, com vistas a possibilitar a manifestação do público em geral quanto a eventuais objeções, os seguintes nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em órgãos estatutários ou contratuais de instituições autorizadas a funcionar, que foram incluídos no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad) e que serão examinados por esta Autarquia: Equipe responsável: Gerência Técnica em São Paulo (GTSP2) Instituição: SRM Bank Instituição de Pagamento S.A. (CNPJ 22.575.466) Órgão estatutário: Diretoria. **Nomes: **Marcos Rafael Mansur, CPF 249.830.158-50; Raphael Salim Mansur, CPF 485.243.808-02; e Salim Raphael Mansur, CPF 139.474.568-08. Equipe responsável: Gerência Técnica em São Paulo (GTSP3) Instituição: Edenred Soluções de Mobilidade e Instituição de Pagamento HU S.A. (CNPJ 18.587.586) Órgão estatutário: Diretoria. **Nome: **Philippe Pierre Marie Blecon, CPF 024.034.898-24.
+
+Eventuais objeções à aprovação dos referidos nomes devem ser apresentadas diretamente a este Banco Central do Brasil, no prazo de até quinze (15) dias, contados da data de publicação deste Comunicado, desde que encaminhadas via Protocolo Digital do Banco Central, com o assunto "Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB", e informando a equipe responsável no campo "destino", com a devida identificação dos autores, acompanhada da documentação comprobatória. Lembramos que as pessoas acima referidas têm o direito a vistas do processo respectivo.
+
+Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro

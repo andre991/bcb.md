@@ -1,0 +1,18 @@
+---
+id: "comunicado-41192"
+tipo: "Comunicado"
+numero: "41192"
+titulo: "Comunicado N° 41.192"
+data_publicacao: "2024-01-30"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga pedido de cancelamento da autorização para funcionamento da CPCI - Companhia de Crédito Imobiliário S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41192"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 41.192
+
+> **Ementa:** Divulga pedido de cancelamento da autorização para funcionamento da CPCI - Companhia de Crédito Imobiliário S.A.
+
+Divulgamos que a CPCI – Companhia de Crédito Imobiliário S.A. solicitou o cancelamento da autorização para funcionamento, em 27 de novembro de 2023. 2. Eventuais objeções ao pedido divulgado por este comunicado, acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que a sociedade pode, na forma da legislação em vigor, ter direito a vista do processo respectivo. - Protocolo Digital (disponível na página do Banco Central do Brasil na internet) - Preencher o campo "Número do Processo Administrativo Eletrônico – PE" com “PE 259760” - Selecionar, no campo "Assunto": Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB - Selecionar, no campo "Destino": DEORF/GTPAL Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro

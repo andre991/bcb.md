@@ -1,0 +1,20 @@
+---
+id: "comunicado-42558"
+tipo: "Comunicado"
+numero: "42558"
+titulo: "Comunicado N° 42.558"
+data_publicacao: "2024-12-16"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42558"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 42.558
+
+> **Ementa:** Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil.
+
+Divulgamos os nomes de pretendentes a cargos de administração em órgãos estatutários ou contratuais de instituições autorizadas a funcionar pelo Banco Central do Brasil, com a indicação dos jornais e das datas de publicação das declarações de propósito a eles referenciadas, bem como do prazo para envio de comunicação de eventuais objeções por parte do público, a partir da divulgação deste comunicado. Instituição: EUTBEM ADMINISTRADORA DE CONSÓRCIO S.A. (CNPJ 40.513.064). Nome: MARCELO GOTHARDO, CPF 338.272.918-01. Jornal Folha de São Paulo, dias 9 e 12 de dezembro de 2024. Componente: Deorf/GTCUR 2. As informações acima são de inteira responsabilidade das instituições informantes. 3. Eventuais objeções à aprovação dos referidos nomes, acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que os pretendentes aos cargos podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Protocolo Digital (disponível na página do Banco Central do Brasil na internet) Selecionar, no campo “Assunto”: Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB Selecionar, no campo “Destino”: o componente do Deorf especificado.
+
+Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro

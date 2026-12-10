@@ -1,0 +1,44 @@
+---
+id: "comunicado-42514"
+tipo: "Comunicado"
+numero: "42514"
+titulo: "Comunicado N° 42.514"
+data_publicacao: "2024-12-10"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8 e 9 de dezembro de 2024."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42514"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 42.514
+
+> **Ementa:** Divulga as Taxas Básicas Financeiras (TBF), os Redutores "R" e as Taxas Referenciais (TR) relativos a 7, 8 e 9 de dezembro de 2024.
+
+De acordo com o que determina a Resolução CMN nº 4.624, de 18.1.2018, comunicamos que as Taxas Básicas Financeiras (TBF), os Redutores "R" e as Taxas Referenciais (TR) relativos aos períodos abaixo especificados são:
+
+I - Taxas Básicas Financeiras (TBF):
+
+a) de 7.12.2024 a 7.1.2025: 0,8005% (oito mil e cinco décimos de milésimo por cento);
+
+b) de 8.12.2024 a 8.1.2025: 0,8454% (oito mil, quatrocentos e cinquenta e quatro décimos de milésimo por cento);
+
+c) de 9.12.2024 a 9.1.2025: 0,8903% (oito mil, novecentos e três décimos de milésimo por cento);
+
+II - Redutores "R":
+
+a) de 7.12.2024 a 7.1.2025: 1,00730032 (um inteiro e setecentos e trinta mil e trinta e dois centésimos de milionésimos);
+
+b) de 8.12.2024 a 8.1.2025: 1,00770370 (um inteiro e setecentos e setenta mil, trezentos e setenta centésimos de milionésimos);
+
+c) de 9.12.2024 a 9.1.2025: 1,00784896 (um inteiro e setecentos e oitenta e quatro mil, oitocentos e noventa e seis centésimos de milionésimos); e
+
+III - Taxas Referenciais (TR):
+
+a) de 7.12.2024 a 7.1.2025: 0,0700% (setecentos décimos de milésimo por cento);
+
+b) de 8.12.2024 a 8.1.2025: 0,0745% (setecentos e quarenta e cinco décimos de milésimo por cento);
+
+c) de 9.12.2024 a 9.1.2025: 0,1046% (mil e quarenta e seis décimos de milésimo por cento).
+
+Andre de Oliveira Amante Chefe do Departamento de Operações do Mercado Aberto

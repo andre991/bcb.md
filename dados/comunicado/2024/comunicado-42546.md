@@ -1,0 +1,32 @@
+---
+id: "comunicado-42546"
+tipo: "Comunicado"
+numero: "42546"
+titulo: "Comunicado N° 42.546"
+data_publicacao: "2024-12-13"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42546"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 42.546
+
+> **Ementa:** Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio
+
+**Aviso de Abertura do Leilão de Câmbio 6/2024**
+
+O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, informa a realização, nesta data, do leilão abaixo discriminado:
+
+Moeda: USD - DOLAR DOS EUA Natureza: Venda À vista Período de Acolhimento de Propostas: 14:41:26 a 14:46:26 Lote Mínimo: USD 1.000.000,00 Data de Liquidação: 17/12/2024
+
+Brasília-DF, 13/12/2024
+
+ALAN DA SILVA ANDRADE MENDES
+
+Chefe de Unidade
+
+CARLOS EDUARDO CREMA BORGES
+
+Chefe Adjunto

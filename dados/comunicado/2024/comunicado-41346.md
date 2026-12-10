@@ -1,0 +1,24 @@
+---
+id: "comunicado-41346"
+tipo: "Comunicado"
+numero: "41346"
+titulo: "Comunicado N° 41.346"
+data_publicacao: "2024-03-11"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41346"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 41.346
+
+> **Ementa:** Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+
+Conforme previsto na regulamentação vigente, divulgo, com vistas a possibilitar a manifestação do público em geral quanto a eventuais objeções, os seguintes nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em órgãos estatutários ou contratuais de instituições autorizadas a funcionar, que foram incluídos no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad) e que serão examinados por esta Autarquia:
+
+Equipe responsável: Gerência Técnica em Belo Horizonte (GTBHO) Instituição: Banco Triângulo S.A. (CNPJ 17.351.180) Órgão estatutário: Diretoria. **Nome: **Camila Lazzarini Martins, CPF 087.047.646-76. Equipe responsável: Gerência Técnica em Curitiba (GTCUR) Instituição: Latam Tecnologia Instituição de Pagamento Ltda. (CNPJ 33.630.661) Órgão estatutário: Administração. **Nome: **Rodrigo Telles Pimenta, CPF 008.782.029-35.
+
+Eventuais objeções à aprovação dos referidos nomes devem ser apresentadas diretamente a este Banco Central do Brasil, no prazo de até quinze (15) dias, contados da data de publicação deste Comunicado, desde que encaminhadas via Protocolo Digital do Banco Central, com o assunto "Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB", e informando a equipe responsável no campo "destino", com a devida identificação dos autores, acompanhada da documentação comprobatória. Lembramos que as pessoas acima referidas têm o direito a vistas do processo respectivo.
+
+Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro
