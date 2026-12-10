@@ -48,3 +48,22 @@ def test_numero_limpo():
     assert numero_limpo("46214.0000000000") == "46214"
     assert numero_limpo("5.123") == "5123"
     assert numero_limpo("707") == "707"
+
+
+def test_historico_avanca_e_para(tmp_path, monkeypatch):
+    import csv
+    from bcb_md import __main__ as cli
+    chamadas = []
+    def falso(de, ate, saida, pausa=0.5, limite=0):
+        ano = int(de[:4]); chamadas.append(ano)
+        return (5, 5, 0) if ano >= 2024 else (0, 0, 0)
+    monkeypatch.setattr(cli, "coletar_periodo", falso)
+    estado = tmp_path / "h.csv"
+    args = ["historico", "--anos", "10", "--estado", str(estado), "--saida", str(tmp_path)]
+    cli.main(args)
+    ano_passado = __import__("datetime").date.today().year
+    assert chamadas == list(range(ano_passado, 2020, -1))
+    anos = [int(l["ano"]) for l in csv.DictReader(estado.open())]
+    assert anos == chamadas
+    cli.main(args)  # histórico completo: não processa mais nada
+    assert chamadas == list(range(ano_passado, 2020, -1))
