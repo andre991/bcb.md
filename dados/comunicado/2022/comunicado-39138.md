@@ -1,0 +1,24 @@
+---
+id: "comunicado-39138"
+tipo: "Comunicado"
+numero: "39138"
+titulo: "Comunicado N° 39.138"
+data_publicacao: "2022-09-13"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome de pessoa com interesse em participar do controle de Instituição de Pagamento."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39138"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 39.138
+
+> **Ementa:** Divulga nome de pessoa com interesse em participar do controle de Instituição de Pagamento.
+
+Divulgamos que a pessoa jurídica abaixo identificada pretende integrar o grupo de controle da sociedade abaixo especificada: Denominação social: EWALLY INSTITUIÇÃO DE PAGAMENTO S.A. CNPJ: 00.714.671/0001-14 Local da sede: São Paulo / SP Controlador: Carrefour S.A. (CNPJ 05.720.151/0001-38).
+
+2. Eventuais objeções à participação da pessoa acima referida no grupo de controle da Ewally Instituição de Pagamento S.A., acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que o pretenso controlador tem, na forma da legislação em vigor, direito a vistas do processo respectivo. Protocolo Digital (disponível na página do Banco Central do Brasil na internet) Preencher o campo “Número do Processo Administrativo Eletrônico – PE” com o número 188512 Selecionar, no campo “Assunto”: Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB Selecionar, no campo “Destino”: Deorf – Gerência Técnica em Belo Horizonte (GTBHO)
+
+Carolina Pancotto Bohrer
+
+Chefe do Departamento de Organização do Sistema Financeiro

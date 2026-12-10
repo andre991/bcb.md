@@ -1,0 +1,22 @@
+---
+id: "comunicado-38349"
+tipo: "Comunicado"
+numero: "38349"
+titulo: "Comunicado N° 38.349"
+data_publicacao: "2022-02-18"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38349"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 38.349
+
+> **Ementa:** Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento
+
+Conforme previsto na regulamentação vigente, divulgo, com vistas a possibilitar a manifestação do público em geral quanto a eventuais objeções, os seguintes nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em órgãos estatutários ou contratuais de instituições de pagamento, que foram incluídos no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad) e que serão examinados por esta Autarquia: Equipe responsável: Gerência Técnica em São Paulo (GTSPA) Instituição: Nu Pagamentos S.A. - Instituição de Pagamento (CNPJ 18.236.120) Órgão estatutário: Diretoria. **Nomes:** Fabiola Bianca Gonçalves Lima Marchiori, CPF 977.662.166-04; e Sandro Magalhães Manteiga, CPF 833.249.766-34.
+
+Eventuais objeções à aprovação dos referidos nomes devem ser apresentadas diretamente a este Banco Central do Brasil, no prazo de até quinze (15) dias, contados da data de publicação deste Comunicado, desde que encaminhadas via Protocolo Digital do Banco Central, com o assunto "Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB", e informando a equipe responsável no campo "destino", com a devida identificação dos autores, acompanhada da documentação comprobatória. Lembramos que as pessoas acima referidas têm o direito a vistas do processo respectivo.
+
+Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro
