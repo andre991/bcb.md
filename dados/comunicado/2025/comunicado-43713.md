@@ -1,0 +1,22 @@
+---
+id: "comunicado-43713"
+tipo: "Comunicado"
+numero: "43713"
+titulo: "Comunicado N° 43.713"
+data_publicacao: "2025-08-20"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome de pessoa com interesse em assumir a condição de controladora da Cactvs Instituição de Pagamento S.A., conforme consta do pedido de autorização para funcionamento de 5 de junho de 2024."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43713"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 43.713
+
+> **Ementa:** Divulga nome de pessoa com interesse em assumir a condição de controladora da Cactvs Instituição de Pagamento S.A., conforme consta do pedido de autorização para funcionamento de 5 de junho de 2024.
+
+Divulgamos que a pessoa física abaixo identificada pretende assumir a condição de controladora de sociedade com as características abaixo especificadas: Denominação social: Cactvs Instituição de Pagamento S.A. CNPJ: 39.696.395/00001-44 Local da sede: São Paulo - SP Nome: Kelvia Carneiro de Linhares Fernandes Passos (CPF nº 486.846.433-72).
+
+2. Eventuais objeções, acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que a pretensa controladora tem, na forma da legislação em vigor, o direito de ter vista do processo. Protocolo Digital (disponível na página do Banco Central do Brasil na internet) Preencher o campo "Número do Processo Administrativo Eletrônico – PE" com: PE 270302. Selecionar, no campo "Assunto": Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB Selecionar, no campo "Destino": Deorf – Gerência Técnica em Salvador (GTSAL).
+
+Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro.

@@ -1,0 +1,20 @@
+---
+id: "comunicado-43059"
+tipo: "Comunicado"
+numero: "43059"
+titulo: "Comunicado N° 43.059"
+data_publicacao: "2025-04-11"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 10 de abril de 2025."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43059"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 43.059
+
+> **Ementa:** Divulga a Taxa Básica Financeira (TBF), o Redutor "R" e a Taxa Referencial (TR) relativos a 10 de abril de 2025.
+
+De acordo com o que determina a Resolução CMN nº 4.624, de 18.1.2018, comunicamos que a Taxa Básica Financeira (TBF), o Redutor "R" e a Taxa Referencial (TR) relativos ao período de 10.4.2025 a 10.5.2025 são, respectivamente: 0,9490% (nove mil, quatrocentos e noventa décimos de milésimo por cento), 1,00803680 (um inteiro e oitocentos e três mil, seiscentos e oitenta centésimos de milionésimos) e 0,1442% (mil, quatrocentos e quarenta e dois décimos de milésimo por cento).
+
+Andre de Oliveira Amante Chefe do Departamento de Operações do Mercado Aberto
