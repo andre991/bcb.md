@@ -7,7 +7,7 @@ on:
     inputs:
       anos:
         description: "Quantos anos processar nesta execução"
-        default: "2"
+        default: "4"
 
 permissions:
   contents: write
@@ -19,19 +19,23 @@ concurrency:
 jobs:
   historico:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Próximos anos do histórico
-        run: python -m bcb_md historico --anos "${{ inputs.anos || '2' }}" --saida dados
-      - name: Gravar
+      # Grava e envia a cada ano: se a execução estourar o tempo, só o ano em andamento se perde.
+      - name: Próximos anos do histórico (um commit por ano)
         run: |
           git config user.name "bcb-md-bot"
           git config user.email "bcb-md-bot@users.noreply.github.com"
-          git add dados estado
-          if git diff --cached --quiet; then echo "Nada novo (histórico completo?)."; exit 0; fi
-          git commit -q -m "BCB: histórico $(tail -n +2 estado/historico.csv | tail -1 | cut -d, -f1)"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done; exit 1
+          for i in $(seq 1 "${{ inputs.anos || '4' }}"); do
+            python -m bcb_md historico --anos 1 --saida dados
+            git add dados estado
+            if git diff --cached --quiet; then echo "Nada novo: histórico completo."; break; fi
+            ANO=$(tail -n +2 estado/historico.csv | tail -1 | cut -d, -f1)
+            git commit -q -m "BCB: histórico $ANO"
+            ok=0; for t in 1 2 3; do git pull -q --rebase && git push -q && ok=1 && break; sleep 10; done
+            [ "$ok" = 1 ] || exit 1
+          done
