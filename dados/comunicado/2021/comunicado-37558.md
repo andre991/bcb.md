@@ -1,0 +1,24 @@
+---
+id: "comunicado-37558"
+tipo: "Comunicado"
+numero: "37558"
+titulo: "Comunicado N° 37.558"
+data_publicacao: "2021-08-23"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37558"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 37.558
+
+> **Ementa:** Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil.
+
+Divulgamos os nomes de pretendentes a cargos de administração em órgãos estatutários ou contratuais de instituições autorizadas a funcionar pelo Banco Central do Brasil, com a indicação dos jornais e das datas de publicação das declarações de propósito a eles referenciadas, bem como do prazo para envio de comunicação de eventuais objeções por parte do público, a partir da divulgação deste comunicado.
+
+Instituição: BOA VIAGEM SOCIEDADE CORRETORA DE CÂMBIO LTDA. (CNPJ 06.373.777). Nomes: ENIO LACERDA MENDONÇA, CPF 706.218.704-63. Jornal Folha de Pernambuco, nos dias 6 e 9 de agosto de 2021. Componente: Deorf/GTREC
+
+Instituição: TransferWise Brasil Corretora de Câmbio Ltda. (CNPJ 36.588.217). Nomes: Guilherme Gallego De Vincenzo, CPF 313.153.578-44. Folha de São Paulo, nos dias 17 e 18 de agosto de 2021. Componente: Deorf/GTSP2
+
+2. As informações acima são de inteira responsabilidade das instituições informantes. 3. Eventuais objeções à aprovação dos referidos nomes, acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que os pretendentes aos cargos podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Protocolo Digital (disponível na página do Banco Central do Brasil na internet) Selecionar, no campo “Assunto”: Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB Selecionar, no campo “Destino”: o componente do Deorf especificado. **_ _**Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro
