@@ -1,0 +1,28 @@
+---
+id: "comunicado-45615"
+tipo: "Comunicado"
+numero: "45615"
+titulo: "Comunicado N° 45.615"
+data_publicacao: "2026-07-22"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45615"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 45.615
+
+> **Ementa:** Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem
+
+**Aviso de Abertura do Leilão de Swap Cambial 222/2026** O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, informa a realização, nesta data, do leilão abaixo discriminado: Moeda: USD - DOLAR DOS EUA Natureza: Swap Cambial Tradicional Posição assumida pelo Banco Central: Compradora Posição assumida pela Instituição Financeira: Vendedora Período de Acolhimento de Propostas: 11:30:00 a 11:40:00 Quantidade Máxima de Propostas por Instituição: 5 Volume da Oferta: 50.000 contratos Nocional em USD: 2.500.000.000,00 Data de início: 03/08/2026 Data de vencimento: 01/10/2026
+
+Brasília-DF, 22/07/2026
+
+RICARDO DA COSTA MARTINELLI
+
+Chefe de Unidade
+
+GUSTAVO SANTINONI VERA
+
+Chefe Adjunto

@@ -1,0 +1,26 @@
+---
+id: "comunicado-45901"
+tipo: "Comunicado"
+numero: "45901"
+titulo: "Comunicado N° 45.901"
+data_publicacao: "2026-09-09"
+orgao: "Banco Central do Brasil"
+ementa: "Prorroga o prazo para conclusão de inquérito"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45901"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 45.901
+
+> **Ementa:** Prorroga o prazo para conclusão de inquérito
+
+O Chefe-Adjunto Substituto do Departamento de Resolução e de Ação Sancionadora, no uso das atribuições que lhe confere o art. 102, inciso I, alínea “e”, do Regimento Interno do Banco Central do Brasil, com base no art. 41, § 2º, da Lei nº 6.024, de 13 de março de 1974, e no art. 3º do Regulamento anexo à Portaria nº 107.768, de 1º de julho de 2020,
+
+A U T O R I Z A:
+
+Art. 1º A prorrogação por mais 30 (trinta) dias, a contar de 11 de setembro de 2026, do prazo para conclusão do inquérito instaurado na Advanced Corretora de Câmbio Ltda., CNPJ 92.856.905/0001-86, com sede em São Paulo/SP.
+
+FÁBIO CARLOS FERREIRA
+
+Chefe-Adjunto Substituto do Departamento de Resolução e de Ação Sancionadora

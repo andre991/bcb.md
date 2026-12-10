@@ -1,0 +1,28 @@
+---
+id: "comunicado-44534"
+tipo: "Comunicado"
+numero: "44534"
+titulo: "Comunicado N° 44.534"
+data_publicacao: "2026-01-14"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o resultado de leilões de swap"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44534"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 44.534
+
+> **Ementa:** Divulga o resultado de leilões de swap
+
+O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, comunica:
+
+**Resultado do Leilão de Swap 15/2026** A taxa de corte do leilão 15/2026 foi de 4,9040. Foram aceitas 5 propostas no total de 34.000 contratos (USD $1.700.000.000,00), com vencimento em 01/04/2026.
+
+**Resultado do Leilão de Swap 16/2026** A taxa de corte do leilão 16/2026 foi de 4,8780. Foram aceitas 2 propostas no total de 16.000 contratos (USD $800.000.000,00), com vencimento em 04/05/2026.
+
+Brasília-DF, 14/01/2026
+
+RICARDO DA COSTA MARTINELLI
+
+Chefe de Unidade

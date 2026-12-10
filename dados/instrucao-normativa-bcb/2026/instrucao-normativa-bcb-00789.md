@@ -1,0 +1,68 @@
+---
+id: "instrucao-normativa-bcb-789"
+tipo: "Instrução Normativa BCB"
+numero: "789"
+titulo: "Instrução Normativa BCB N° 789"
+data_publicacao: "2026-11-19"
+orgao: "Banco Central do Brasil"
+ementa: "Altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Instrução Normativa BCB N° 789
+
+> **Ementa:** Altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024.
+
+Resolução Nº 222
+
+INSTRUÇÃO NORMATIVA BCB Nº 789, DE 19 DE NOVEMBRO DE 2026
+
+Altera a Instrução Normativa BCB nº 5​06, de 29 de agosto de 2024.
+
+A Chefe substituta do Departamento de Operações do Mercado Aberto (Demab), no uso da atribuição que confere o art. 23, inciso I, alínea “a”, do Regimento Interno do Banco Central do Brasil, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, e tendo em conta o disposto no art. 2º da Resolução BCB nº 55, de 16 de dezembro de 2020,
+
+R E S O L V E :
+
+Art. 1º A Instrução Normativa BCB nº 506, de 29 de agosto de 2024, passa a vigorar com as seguintes alterações:
+
+“Art.15. ...................................................................................................................................
+
+.................................................................................................................................................
+
+III - inseridos em tela dos módulos Oferta Pública (Ofpub) ou Oferta a _Dealers_ (_Ofdealers_) pelo participante ou por seu liquidante-padrão, conforme o caso, para:
+
+a) constituição ou liberação antecipada de depósito voluntário a prazo no Banco Central do Brasil; e
+
+b) operações de que trata o art.74, inciso I do Regulamento do Selic;
+
+IV - inseridos em tela do módulo Oferta Pública (Ofpub) pelo participante ou por seu liquidante-padrão ou pelo Banco Central do Brasil, desde que apresente débito financeiro no resultado compensado, para as operações de que trata o art. 74, inciso IV do Regulamento do Selic;
+
+V - enviados por meio de mensagem transmitida na Rede do Sistema Financeiro Nacional (RSFN), conforme estabelecido em normativo expedido pelo Banco Central do Brasil;
+
+VI - enviados por meio de arquivo transmitido na RSFN, pelo participante responsável pelo Tesouro Direto, para os comandos relativos às contas individualizadas do Tesouro Direto; ou
+
+VII - enviados por meio da plataforma _Pre-matching_, quando esse envio for autorizado pelo participante transmissor de comandos relativos à ponta 1 em uma intermediação em que há apenas um único vendedor para diversos compradores (“1:N”) ou um único comprador para diversos vendedores (“N:1”).
+
+.................................................................................................................................................
+
+§ 2º .........................................................................................................................................
+
+.................................................................................................................................................
+
+II - nas operações compromissadas contratadas com o Banco Central do Brasil pelos módulos Ofpub e _Ofdealers_, com exceção das operações mencionadas nos incisos III, alínea "b", e IV do _caput_;
+
+.......................................................................................................................................” (NR)
+
+Art. 2º Esta Instrução Normativa entra em vigor em 27 de novembro de 2026.
+
+BEATRIZ DA COSTA LOURENÇO
+
+NOTA
+
+A presente instrução normativa altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024, que estabelece prazos, horários e procedimentos operacionais previstos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), anexo à Resolução BCB nº 55, de 16 de dezembro de 2020.
+
+2. O Decreto nº 10.411, de 30 de junho de 2020, regulamenta a realização de análise de impacto regulatório (AIR) como pré-requisito à edição de ato normativo. Entretanto, em seu artigo 4º, o referido decreto estabelece as hipóteses de dispensa de realização de AIR. A presente instrução normativa se enquadra na hipótese prevista no inciso III, ato normativo considerado de baixo impacto, pois apenas orienta a execução de obrigação já contida em outra norma vigente. Assim, com base no inciso III do art. 4º do Decreto nº 10.411, de 2020, entendo que a edição da presente IN BCB dispensa a realização de AIR.
+
+BEATRIZ DA COSTA LOURENÇO Chefe substituta do Demab

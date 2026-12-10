@@ -1,0 +1,28 @@
+---
+id: "comunicado-45590"
+tipo: "Comunicado"
+numero: "45590"
+titulo: "Comunicado N° 45.590"
+data_publicacao: "2026-07-17"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45590"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 45.590
+
+> **Ementa:** Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem
+
+**Aviso de Abertura do Leilão de Swap Cambial 217/2026** O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, informa a realização, nesta data, do leilão abaixo discriminado: Moeda: USD - DOLAR DOS EUA Natureza: Swap Cambial Tradicional Posição assumida pelo Banco Central: Compradora Posição assumida pela Instituição Financeira: Vendedora Período de Acolhimento de Propostas: 11:30:00 a 11:40:00 Quantidade Máxima de Propostas por Instituição: 5 Volume da Oferta: 50.000 contratos Nocional em USD: 2.500.000.000,00 Data de início: 03/08/2026 Data de vencimento: 03/11/2026
+
+Brasília-DF, 17/07/2026
+
+RICARDO DA COSTA MARTINELLI
+
+Chefe de Unidade
+
+GUSTAVO SANTINONI VERA
+
+Chefe Adjunto

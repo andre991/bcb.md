@@ -1,0 +1,26 @@
+---
+id: "comunicado-44823"
+tipo: "Comunicado"
+numero: "44823"
+titulo: "Comunicado N° 44.823"
+data_publicacao: "2026-03-05"
+orgao: "Banco Central do Brasil"
+ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de controlador do Banco Master Múltiplo S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44823"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 44.823
+
+> **Ementa:** Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de controlador do Banco Master Múltiplo S.A.
+
+Em complementação ao Comunicado nº 44.235, de 18 de novembro de 2025, relativo ao regime de resolução do Banco Master Múltiplo S.A., CNPJ 33.884.941/0001-94, decretado por meio do Ato do Presidente nº 1.370, da mesma data, comunico a incidência do gravame de indisponibilidade sobre os bens do controlador:
+
+Titan Capital Holding, CNPJ 57.265.362/0001-21
+
+2. A incidência da indisponibilidade decorre das disposições do art. 36 da Lei nº 6.024, de 1974, e do art. 2º da Lei nº 9.447, de 14 de março de 1997, em razão da participação no controle indireto da mencionada instituição, nos doze meses anteriores à data da decretação do regime de resolução, conforme Mapas de Composição de Capital homologados pelo Banco Central no âmbito dos PEs 283464, 289501, 296859.
+
+AARAO DIAMANTINO OLIVEIRA
+
+Chefe Adjunto do Departamento de Resolução e de Ação Sancionadora
