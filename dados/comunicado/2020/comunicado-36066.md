@@ -1,0 +1,26 @@
+---
+id: "comunicado-36066"
+tipo: "Comunicado"
+numero: "36066"
+titulo: "Comunicado N° 36.066"
+data_publicacao: "2020-08-20"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36066"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 36.066
+
+> **Ementa:** Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio
+
+**Resultado do Leilão de Câmbio 61/2020**
+
+O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, comunica que a taxa de corte do leilão **61/2020** foi de **5,6401**. Foram aceitas 3 propostas no valor total de **USD $590.000.000,00**.
+
+Brasília-DF, 20/08/2020
+
+ALAN DA SILVA ANDRADE MENDES
+
+Chefe de Unidade

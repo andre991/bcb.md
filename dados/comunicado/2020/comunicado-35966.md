@@ -1,0 +1,20 @@
+---
+id: "comunicado-35966"
+tipo: "Comunicado"
+numero: "35966"
+titulo: "Comunicado N° 35.966"
+data_publicacao: "2020-07-24"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35966"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 35.966
+
+> **Ementa:** Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil.
+
+Divulgamos os nomes de pretendentes a cargos de administração em órgãos estatutários ou contratuais de instituições autorizadas a funcionar pelo Banco Central do Brasil, com a indicação dos jornais e das datas de publicação das declarações de propósito a eles referenciadas, bem como do prazo para envio de comunicação de eventuais objeções por parte do público, a partir da divulgação deste comunicado. Instituição: BANCO WOORI BANK DO BRASIL S.A. (CNPJ 15.357.060). Nomes: Jungsun Kim, sem CPF. O Estado de São Paulo, 21 e 22 de julho de 2020. Componente: Deorf/GTSP1
+
+Instituição: Banco Clássico S.A. (CNPJ 31.597.552). Nomes: Raquel da Fonseca Cantarino, CPF 025.407.357-38. Monitor Mercantil, 23 e 24 de julho de 2020. Componente: Deorf/GTRJA 2. As informações acima são de inteira responsabilidade das instituições informantes. 3. Eventuais objeções à aprovação dos referidos nomes, acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que os pretendentes aos cargos podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Protocolo Digital (disponível na página do Banco Central do Brasil na internet) Selecionar, no campo “Assunto”: Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB Selecionar, no campo “Destino”: o componente do Deorf especificado. **_ _**José Reynaldo de Almeida Furlani Chefe do Departamento de Organização do Sistema Financeiro.

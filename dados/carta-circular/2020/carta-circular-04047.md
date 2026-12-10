@@ -1,0 +1,28 @@
+---
+id: "carta-circular-4047"
+tipo: "Carta Circular"
+numero: "4047"
+titulo: "Carta Circular N° 4.047"
+data_publicacao: "2020-05-08"
+orgao: "Banco Central do Brasil"
+ementa: "Revoga a Carta Circular nº 3.637, de 17 de março de 2014, que divulga procedimentos para remessa das informações relativas às contas simplificadas."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4047"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular N° 4.047
+
+> **Ementa:** Revoga a Carta Circular nº 3.637, de 17 de março de 2014, que divulga procedimentos para remessa das informações relativas às contas simplificadas.
+
+> **Situação:** revogada
+
+O Chefe do Departamento de Monitoramento do Sistema Financeiro (Desig), no uso das atribuições que lhe conferem os arts. 23, inciso I, alínea “a”, e 77, inciso III, ambos do Regimento Interno do Banco Central do Brasil, anexo à Portaria nº 84.287, de 27 de fevereiro de 2015, e tendo em vista o disposto na Circular nº 3.988, de 4 de março de 2020,
+
+RESOLVE:
+
+Art. 1º Revogar a Carta Circular nº 3.637, de 17 de março de 2014.
+
+Art. 2º Esta Carta Circular entra em vigor na data de sua publicação.
+
+Gilneu Francisco Astolfi Vivan

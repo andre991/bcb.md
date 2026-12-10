@@ -1,0 +1,32 @@
+---
+id: "comunicado-35286"
+tipo: "Comunicado"
+numero: "35286"
+titulo: "Comunicado N° 35.286"
+data_publicacao: "2020-03-10"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35286"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 35.286
+
+> **Ementa:** Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax
+
+**Aviso de Abertura do Leilão de Câmbio 7/2020**
+
+O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, informa a realização, nesta data, do leilão abaixo discriminado:
+
+Moeda: USD - DOLAR DOS EUA Natureza: Venda À vista Ptax Período de Acolhimento de Propostas: 09:10:00 a 09:15:00 Lote Mínimo: USD 1.000.000,00 Data de Liquidação: 12/03/2020
+
+Brasília-DF, 10/03/2020
+
+ALAN DA SILVA ANDRADE MENDES
+
+Chefe de Unidade
+
+LUIS GUILHERME SICILIANO PONTES
+
+Chefe Adjunto

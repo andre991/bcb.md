@@ -1,0 +1,20 @@
+---
+id: "comunicado-36378"
+tipo: "Comunicado"
+numero: "36378"
+titulo: "Comunicado N° 36.378"
+data_publicacao: "2020-11-11"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36378"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 36.378
+
+> **Ementa:** Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil.
+
+Divulgamos os nomes de pretendentes a cargos de administração em órgãos estatutários ou contratuais de instituições autorizadas a funcionar pelo Banco Central do Brasil, com a indicação dos jornais e das datas de publicação das declarações de propósito a eles referenciadas, bem como do prazo para envio de comunicação de eventuais objeções por parte do público, a partir da divulgação deste comunicado. Instituição: BANCO COOPERATIVO DO BRASIL S.A. – BANCOOB (CNPJ 02.038.232). Nomes: MARCELO MARTINS, CPF 091.197.538-10. Valor Econômico Nacional, 10 e 11 de novembro de 2020. Componente: Deorf/GTBHO
+
+Instituição: CAIXA CONSÓRCIOS S.A. - ADMINISTRADORA DE CONSÓRCIOS (CNPJ 05.349.595). Nomes: MOZART DE OLIVEIRA FARIAS, CPF 783.813.557-53. Correio Braziliense, 5 e 6 de novembro de 2020 . Componente: Deorf/GTCUR 2. As informações acima são de inteira responsabilidade das instituições informantes. 3. Eventuais objeções à aprovação dos referidos nomes, acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que os pretendentes aos cargos podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Protocolo Digital (disponível na página do Banco Central do Brasil na internet) Selecionar, no campo “Assunto”: Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB Selecionar, no campo “Destino”: o componente do Deorf especificado. **_ _**José Reynaldo de Almeida Furlani Chefe do Departamento de Organização do Sistema Financeiro.

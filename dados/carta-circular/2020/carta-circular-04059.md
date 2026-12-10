@@ -1,0 +1,30 @@
+---
+id: "carta-circular-4059"
+tipo: "Carta Circular"
+numero: "4059"
+titulo: "Carta Circular N° 4.059"
+data_publicacao: "2020-06-09"
+orgao: "Banco Central do Brasil"
+ementa: "Altera a entrada em vigor da Carta Circular nº 3.989, de 6 de dezembro de 2019, em função dos impactos da Covid-19 na economia."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4059"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular N° 4.059
+
+> **Ementa:** Altera a entrada em vigor da Carta Circular nº 3.989, de 6 de dezembro de 2019, em função dos impactos da Covid-19 na economia.
+
+> **Situação:** revogada
+
+O Chefe do Departamento de Monitoramento do Sistema Financeiro (Desig), no uso da atribuição que lhe confere o art. 23, inciso I, alínea “a”, do Regimento Interno do Banco Central do Brasil, anexo à Portaria nº 84.287, de 27 de fevereiro de 2015, com base no art. 77, inciso III, do referido Regimento, e tendo em vista o disposto nas Resoluções ns. 4.553, de 30 de janeiro de 2017, 4.557, de 23 de fevereiro de 2017, e 4.606, de 19 de outubro de 2017, e na Circular nº 3.742, de 8 de janeiro de 2015,
+
+RESOLVE:
+
+Art. 1º A Carta Circular nº 3.989, de 6 de dezembro de 2019, passa a vigorar com a seguinte alteração:
+
+“Art. 6º Esta Carta Circular entra em vigor em 1º de outubro de 2020.” (NR)
+
+Art. 2º Esta Carta Circular entra em vigor na data da sua publicação.
+
+Gilneu Francisco Astolfi Vivan
