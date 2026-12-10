@@ -11,26 +11,38 @@ from . import bcb
 from .converter import converter_norma
 
 
-def coletar_periodo(de, ate, saida, pausa=0.5, limite=0):
-    """Baixa e converte as normas do período. Devolve (encontradas, convertidas, erros)."""
+def _converter_um(it, saida, pausa):
+    """Baixa e grava uma norma. Devolve None se deu certo, ou a mensagem de erro."""
+    try:
+        rota, bruto = bcb.detalhe(it["tipo"], it["numero"])
+        if not bruto:
+            raise RuntimeError("sem conteúdo")
+        caminho, md = converter_norma(bruto, it["tipo"], it["numero"], rota)
+        destino = saida / caminho
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(md, encoding="utf-8")
+        return None
+    except Exception as e:  # segue para a próxima norma e registra o erro
+        return f"ERRO {it['tipo']} {it['numero']}: {e}"
+    finally:
+        time.sleep(pausa)
+
+
+def coletar_periodo(de, ate, saida, pausa=0.5, limite=0, paralelo=4):
+    """Baixa e converte as normas do período, com algumas consultas em paralelo.
+    Devolve (encontradas, convertidas, erros)."""
+    from concurrent.futures import ThreadPoolExecutor
     saida = Path(saida)
     itens = bcb.buscar(de, ate)
     print(f"{len(itens)} normas entre {de} e {ate}", flush=True)
     ok = erros = 0
-    for it in itens[: limite or None]:
-        try:
-            rota, bruto = bcb.detalhe(it["tipo"], it["numero"])
-            if not bruto:
-                raise RuntimeError("sem conteúdo")
-            caminho, md = converter_norma(bruto, it["tipo"], it["numero"], rota)
-            destino = saida / caminho
-            destino.parent.mkdir(parents=True, exist_ok=True)
-            destino.write_text(md, encoding="utf-8")
-            ok += 1
-        except Exception as e:  # segue para a próxima norma e registra o erro
-            erros += 1
-            print(f"ERRO {it['tipo']} {it['numero']}: {e}", file=sys.stderr, flush=True)
-        time.sleep(pausa)
+    with ThreadPoolExecutor(max_workers=max(1, paralelo)) as ex:
+        for erro in ex.map(lambda it: _converter_um(it, saida, pausa), itens[: limite or None]):
+            if erro:
+                erros += 1
+                print(erro, file=sys.stderr, flush=True)
+            else:
+                ok += 1
     print(f"convertidas: {ok}, erros: {erros}", flush=True)
     return len(itens), ok, erros
 

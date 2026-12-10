@@ -67,3 +67,17 @@ def test_historico_avanca_e_para(tmp_path, monkeypatch):
     assert anos == chamadas
     cli.main(args)  # histórico completo: não processa mais nada
     assert chamadas == list(range(ano_passado, 2020, -1))
+
+
+def test_coletar_periodo_paralelo(tmp_path, monkeypatch):
+    from bcb_md import __main__ as cli, bcb
+    itens = [{"tipo": "Resolução CMN", "numero": str(n), "data": "2026-01-02", "titulo": "", "assunto": ""} for n in range(1, 9)]
+    monkeypatch.setattr(bcb, "buscar", lambda de, ate: itens)
+    def detalhe(tipo, numero):
+        if numero == "3":
+            return None, None
+        return "exibenormativo", dict(BRUTO, Data="2026-01-02T00:00:00")
+    monkeypatch.setattr(bcb, "detalhe", detalhe)
+    total, ok, erros = cli.coletar_periodo("2026-01-01", "2026-01-31", tmp_path, pausa=0)
+    assert (total, ok, erros) == (8, 7, 1)
+    assert len(list(tmp_path.rglob("*.md"))) == 7
