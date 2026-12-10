@@ -3,7 +3,6 @@
 As normas do Banco Central do Brasil e do Conselho Monetário Nacional em Markdown, organizadas para serem lidas
 por IAs. Projeto irmão do [dou.md](https://github.com/andre991/dou.md), com o mesmo formato.
 
-**Estado:** prova de conceito. A coleta ainda está sendo validada com dados reais.
 
 ## Fonte
 
@@ -40,10 +39,21 @@ fonte: "Banco Central do Brasil - Busca de Normas"
 Texto da norma, com negrito, listas e tabelas em Markdown.
 ```
 
+## Como funciona
+
+| Workflow | Quando | O que faz |
+|---|---|---|
+| **Bot diário do BCB** | todo dia, 9h de Brasília | Baixa as normas dos últimos 10 dias (pega as novas e as que mudaram, como revogações recentes) e grava em `dados/` |
+| **Carga do histórico do BCB** | a cada 2 horas, até completar | Processa dois anos por vez, do ano atual para trás, e registra cada ano em [`estado/historico.csv`](estado/historico.csv). Para sozinho depois de 3 anos seguidos sem normas |
+
+Os dois gravam no mesmo branch e nunca rodam ao mesmo tempo.
+
 ## Rodando localmente
 
 ```bash
 python -m bcb_md sondar --de 2026-11-01 --ate 2026-11-30            # guarda respostas brutas em sonda/
 python -m bcb_md coletar --de 2026-11-01 --ate 2026-11-30 --saida dados
+python -m bcb_md coletar --dias 10                                   # o que o bot diário faz
+python -m bcb_md historico --anos 1                                  # próximo ano do histórico
 python -m pytest -q
 ```

@@ -1,0 +1,37 @@
+name: Carga do histórico do BCB
+
+on:
+  schedule:
+    - cron: "30 */2 * * *"   # a cada 2 horas, até completar
+  workflow_dispatch:
+    inputs:
+      anos:
+        description: "Quantos anos processar nesta execução"
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados
+  cancel-in-progress: false
+
+jobs:
+  historico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Próximos anos do histórico
+        run: python -m bcb_md historico --anos "${{ inputs.anos || '2' }}" --saida dados
+      - name: Gravar
+        run: |
+          git config user.name "bcb-md-bot"
+          git config user.email "bcb-md-bot@users.noreply.github.com"
+          git add dados estado
+          if git diff --cached --quiet; then echo "Nada novo (histórico completo?)."; exit 0; fi
+          git commit -q -m "BCB: histórico $(tail -n +2 estado/historico.csv | tail -1 | cut -d, -f1)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done; exit 1
