@@ -1,0 +1,20 @@
+---
+id: "comunicado-40171"
+tipo: "Comunicado"
+numero: "40171"
+titulo: "Comunicado N° 40.171"
+data_publicacao: "2023-05-16"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40171"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 40.171
+
+> **Ementa:** Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento.
+
+Divulgamos que as pessoas físicas e jurídicas abaixo identificadas pretendem integrar o grupo de controle da sociedade abaixo especificada: Denominação social: Trivale Instituição de Pagamento Ltda. CNPJ: 00.604.122/0001-97 Local da sede: Uberlândia/MG Nomes: Valeinvest Participações e Investimentos S/A, CNPJ 15.703.808/0001-02 (controlador direto); e Egton de Oliveira Pajaro Júnior, CPF 393.527.576-53; Fábio José Felice Pajaro, CPF 446.037.626-15; e Cláudio Roberto Felice Pajaro, CPF 526.331.876-68 (controladores finais). 2. Eventuais objeções à participação das pessoas acima referidas no grupo de controle da Trivale Instituição de Pagamento Ltda., acompanhadas da documentação comprobatória, devem ser apresentadas diretamente ao Banco Central do Brasil, por meio do Protocolo Digital, na forma especificada abaixo, no prazo de quinze dias contados da divulgação deste comunicado, observado que os pretensos controladores têm, na forma da legislação em vigor, o direito de ter vistas do processo. Protocolo Digital (disponível na página do Banco Central do Brasil na internet) Preencher o campo “Número do Processo Administrativo Eletrônico – PE” com o número 182441. Selecionar, no campo “Assunto”: Autorizações e Licenciamentos para Instituições Supervisionadas e para Integrantes do SPB Selecionar, no campo “Destino”: Deorf/Difin
+
+Carolina Pancotto Bohrer Chefe do Departamento de Organização do Sistema Financeiro
