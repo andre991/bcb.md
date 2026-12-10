@@ -1,0 +1,32 @@
+---
+id: "comunicado-34395"
+tipo: "Comunicado"
+numero: "34395"
+titulo: "Comunicado N° 34.395"
+data_publicacao: "2019-10-09"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34395"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 34.395
+
+> **Ementa:** Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap
+
+O Banco Central do Brasil comunica que o leilão de venda à vista pela Ptax (Comunicado 34.389) teve diferencial de corte de -0,000240 e volume total aceito de US$ 525.000.000,00 e que o leilão de swap com vencimento em 02/12/2019 no qual o Banco Central assume a posição vendedora (Comunicado 34.390) teve PU de corte de 99,588600 com 10.500 contratos aceitos.
+
+Brasília-DF, 09/10/2019
+
+Luis Guilherme Siciliano Pontes
+
+Chefe de Unidade
+
+Depin
+
+Andre de Oliveira Amante
+
+Chefe de Unidade
+
+Demab

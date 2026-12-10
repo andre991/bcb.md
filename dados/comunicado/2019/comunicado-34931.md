@@ -1,0 +1,26 @@
+---
+id: "comunicado-34931"
+tipo: "Comunicado"
+numero: "34931"
+titulo: "Comunicado N° 34.931"
+data_publicacao: "2019-12-18"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34931"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 34.931
+
+> **Ementa:** Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio
+
+**Resultado do Leilão de Câmbio 125/2019**
+
+O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, comunica que a taxa de corte do leilão **125/2019** foi de **3,140000%**. Foi aceita 1 proposta no valor total de **USD $650.000.000,00**.
+
+Brasília-DF, 18/12/2019
+
+LUIS GUILHERME SICILIANO PONTES
+
+Chefe de Unidade

@@ -1,0 +1,32 @@
+---
+id: "comunicado-34407"
+tipo: "Comunicado"
+numero: "34407"
+titulo: "Comunicado N° 34.407"
+data_publicacao: "2019-10-10"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34407"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 34.407
+
+> **Ementa:** Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap
+
+O Banco Central do Brasil comunica que o leilão de venda à vista pela Ptax (Comunicado 34.402) teve diferencial de corte de -0,000219 e volume total aceito de US$ 525.000.000,00 e que o leilão de swap com vencimento em 02/12/2019 no qual o Banco Central assume a posição vendedora (Comunicado 34.399) teve PU de corte de 99,599300 com 10.500 contratos aceitos.
+
+Brasília-DF, 10/10/2019
+
+Luis Guilherme Siciliano Pontes
+
+Chefe de Unidade
+
+Depin
+
+Andre de Oliveira Amante
+
+Chefe de Unidade
+
+Demab

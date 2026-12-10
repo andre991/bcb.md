@@ -1,0 +1,18 @@
+---
+id: "comunicado-33277"
+tipo: "Comunicado"
+numero: "33277"
+titulo: "Comunicado N° 33.277"
+data_publicacao: "2019-03-15"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Tocantins S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33277"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 33.277
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Tocantins S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no Jornal Daqui, nos dias 13 e 14 de março de 2019. **"**DECLARAÇÃO DE PROPÓSITO DENISE ROCHA DOMINGUES, CPF nº 046.448.048-51; AGUIDA RAQUEL FIRMINO DA SILVA, CPF nº 933.816.031-91; JOÃO FERNANDES LINO FILHO, CPF nº 844.130.421-15; DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de administração na AGÊNCIA DE FOMENTO DO ESTADO DO TOCANTINS S/A. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro (Deorf) Gerência-Técnica em Belo Horizonte (GTBHO) Avenida Álvares Cabral, 1.605 – 2º andar – Santo Agostinho 30170-001 Belo Horizonte – MG FAX: (31) 3335-9928 Telefones: (31) 3253-7448, 3253-7447 e 3253-7449 E-mail: gtbho.deorf@bcb.gov.br**" _ _**José Reynaldo de Almeida Furlani Chefe do Departamento de Organização do Sistema Financeiro.

@@ -1,0 +1,22 @@
+---
+id: "comunicado-33198"
+tipo: "Comunicado"
+numero: "33198"
+titulo: "Comunicado N° 33.198"
+data_publicacao: "2019-02-22"
+orgao: "Banco Central do Brasil"
+ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33198"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 33.198
+
+> **Ementa:** Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN.
+
+Em conformidade com o disposto na Circular nº 3.629, de 19 de fevereiro de 2013, comunico a alteração do Dicionário de Domínios associado ao Catálogo de Serviços do SFN e a sua publicação, no sítio do Banco Central do Brasil, na internet, em Estabilidade Financeira, Sistema Financeiro Nacional, Sistemas e Informações ao BC, Comunicação Eletrônica de Dados (https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados).
+
+Eduardo Weller
+
+Comitê Gestor da Comunicação Eletrônica de Dados no Âmbito do SFN

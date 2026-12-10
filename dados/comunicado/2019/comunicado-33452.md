@@ -1,0 +1,18 @@
+---
+id: "comunicado-33452"
+tipo: "Comunicado"
+numero: "33452"
+titulo: "Comunicado N° 33.452"
+data_publicacao: "2019-04-24"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Banco PSA Finance Brasil S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33452"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 33.452
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Banco PSA Finance Brasil S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal O Estado de São Paulo, nos dias 22 e 23 de abril de 2019. **"**DECLARAÇÃO DE PROPÓSITO NEREU AMANN KRATZ, brasileiro, casado, contador, portador da Cédula de Identidade RG nº 22.189.272-2 SSP-SP, inscrito no CPF/MF sob o nº 093.025.858-40, com endereço profissional na Cidade de São Paulo, Estado de São Paulo, na Avenida das Nações Unidas, nº 12.495, 11º andar, Brooklin, CEP 04578-000, Brasil. DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de administração no BANCO PSA FINANCE BRASIL S.A., instituição financeira, inscrita no CNPJ/MF sob o nº 03.502.961/0001-92, com sede na Cidade de São Paulo, Estado de São Paulo, na Avenida das Nações Unidas, 12.495, 11º andar, Brooklin. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro – DEORF Gerência-Técnica em São Paulo 1 Avenida Paulista, 1.804 – 5º andar – Bela Vista 01310-922 São Paulo, SP**" _ _**José Reynaldo de Almeida Furlani Chefe do Departamento de Organização do Sistema Financeiro.

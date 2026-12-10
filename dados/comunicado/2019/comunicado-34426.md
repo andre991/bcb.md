@@ -1,0 +1,32 @@
+---
+id: "comunicado-34426"
+tipo: "Comunicado"
+numero: "34426"
+titulo: "Comunicado N° 34.426"
+data_publicacao: "2019-10-14"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34426"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 34.426
+
+> **Ementa:** Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap
+
+O Banco Central do Brasil comunica que o leilão de venda à vista pela Ptax (Comunicado 34.421) teve diferencial de corte de -0,000229 e volume total aceito de US$ 100.000.000,00 e que o leilão de swap com vencimento em 02/12/2019 no qual o Banco Central assume a posição vendedora (Comunicado 34.420) teve PU de corte de 99,631000 com 2.000 contratos aceitos.
+
+Brasília-DF, 14/10/2019
+
+Luis Guilherme Siciliano Pontes
+
+Chefe de Unidade
+
+Depin
+
+Andre de Oliveira Amante
+
+Chefe de Unidade
+
+Demab

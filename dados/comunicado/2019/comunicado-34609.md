@@ -1,0 +1,20 @@
+---
+id: "comunicado-34609"
+tipo: "Comunicado"
+numero: "34609"
+titulo: "Comunicado N° 34.609"
+data_publicacao: "2019-11-06"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Encosta Superior do Nordeste RS RS - Sicredi Nordeste RS."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34609"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 34.609
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Encosta Superior do Nordeste RS RS - Sicredi Nordeste RS.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no Jornal NH, nos dias 30 e 31 de outubro de 2019. **"DECLARAÇÃO DE PROPÓSITO**
+
+Os abaixo subscritos, na condição de administradores da Cooperativa de Crédito, Poupança e Investimento Encosta Superior do Nordeste RS – Sicredi Nordeste RS, por intermédio do presente instrumento, I - D E C L A R A M, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de permanecer exercendo cargos na administração da cooperativa, a qual submeteu ao Banco Central do Brasil pedido de mudança de categoria de clássica para plena. II - E S C L A R E C E M que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da data da publicação desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil Departamento de Organização do Sistema Financeiro - Deorf Rua 7 de Setembro, 586, 12º andar - Centro Porto Alegre - RS, CEP 90010-190 Rolante, 28 de outubro de 2019. Celso Agustinho Trentin, CPF nº 300.821.290-53, Presidente; Paulo Delfim Mendes, CPF nº 166.144.450-49, Vice-Presidente; Valdeci Lino da Cunha, CPF nº 300.544.510-00, Conselheiro de administração efetivo; Leandro Luis Rossi, CPF nº 893.938.990-53, Conselheiro de administração efetivo; Luiz Antonio Reichert, CPF nº 300.576.040-53, Conselheiro de administração efetivo; Marcelo Meyer dos Santos, CPF nº 958.314.790-72, Conselheiro de administração efetivo; Amilco Witt Knevitz, CPF nº 284.794.240-87, Conselheiro de administração efetivo; Álvaro Link, CPF nº 636.895.610-00, Diretor Executivo; Sherlei Zucchetti, CPF nº 765.332.120-87, Diretor de Operações.**" _ _**José Reynaldo de Almeida Furlani Chefe do Departamento de Organização do Sistema Financeiro.

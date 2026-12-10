@@ -1,0 +1,32 @@
+---
+id: "comunicado-34640"
+tipo: "Comunicado"
+numero: "34640"
+titulo: "Comunicado N° 34.640"
+data_publicacao: "2019-11-07"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34640"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 34.640
+
+> **Ementa:** Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap
+
+O Banco Central do Brasil comunica que o leilão de venda à vista pela Ptax (Comunicado 34.636) teve diferencial de corte de -0,000193 e volume total aceito de US$ 300.000.000,00 e que o leilão de swap com vencimento em 02/01/2020 no qual o Banco Central assume a posição vendedora (Comunicado 34.634) teve taxa de corte de 2,501% e PU de 99,619400 com 6.000 contratos aceitos.
+
+Brasília-DF, 07/11/2019
+
+Alan da Silva Andrade Mendes
+
+Chefe de Unidade
+
+Depin
+
+Andre de Oliveira Amante
+
+Chefe de Unidade
+
+Demab

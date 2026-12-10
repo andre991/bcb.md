@@ -1,0 +1,18 @@
+---
+id: "comunicado-33104"
+tipo: "Comunicado"
+numero: "33104"
+titulo: "Comunicado N° 33.104"
+data_publicacao: "2019-02-04"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Volkswagen S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33104"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 33.104
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Banco Volkswagen S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal Valor Econômico, nos dias 31 de janeiro e 1º de fevereiro de 2019. **"**DECLARAÇÃO DE PROPÓSITO Décio Cunha Júnior, CPF 548.348.726-53, DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de administração no Banco Volkswagen S.A. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro – DEORF Gerência Técnica em São Paulo – GTSP1 Av. Paulista, 1804 – Caixa Postal 1964 – CEP 01310-922 São Paulo – SP**" _ _**José Reynaldo de Almeida Furlani Chefe do Departamento de Organização do Sistema Financeiro.

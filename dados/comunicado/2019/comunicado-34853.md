@@ -1,0 +1,32 @@
+---
+id: "comunicado-34853"
+tipo: "Comunicado"
+numero: "34853"
+titulo: "Comunicado N° 34.853"
+data_publicacao: "2019-12-10"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34853"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 34.853
+
+> **Ementa:** Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax
+
+**Aviso de Abertura do Leilão de Câmbio 112/2019**
+
+O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, informa a realização, nesta data, do leilão abaixo discriminado:
+
+Moeda: USD - DOLAR DOS EUA Natureza: Venda À vista Ptax Período de Acolhimento de Propostas: 09:30:00 a 09:35:00 Lote Mínimo: USD 1.000.000,00 Data de Liquidação: 12/12/2019
+
+Brasília-DF, 10/12/2019
+
+ALAN DA SILVA ANDRADE MENDES
+
+Chefe de Unidade
+
+LUIS GUILHERME SICILIANO PONTES
+
+Chefe Adjunto

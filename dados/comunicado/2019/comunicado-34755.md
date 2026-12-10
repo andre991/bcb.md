@@ -1,0 +1,32 @@
+---
+id: "comunicado-34755"
+tipo: "Comunicado"
+numero: "34755"
+titulo: "Comunicado N° 34.755"
+data_publicacao: "2019-11-26"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34755"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 34.755
+
+> **Ementa:** Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio
+
+**Aviso de Abertura do Leilão de Câmbio 101/2019**
+
+O Departamento das Reservas Internacionais (DEPIN), do Banco Central do Brasil, informa a realização, nesta data, do leilão abaixo discriminado:
+
+Moeda: USD - DOLAR DOS EUA Natureza: Venda À vista Período de Acolhimento de Propostas: 15:35:06 a 15:40:06 Lote Mínimo: USD 1.000.000,00 Data de Liquidação: 29/11/2019
+
+Brasília-DF, 26/11/2019
+
+ALAN DA SILVA ANDRADE MENDES
+
+Chefe de Unidade
+
+LUIS GUILHERME SICILIANO PONTES
+
+Chefe Adjunto
