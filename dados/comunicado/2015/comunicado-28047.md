@@ -1,0 +1,18 @@
+---
+id: "comunicado-28047"
+tipo: "Comunicado"
+numero: "28047"
+titulo: "Comunicado Nº 28.047"
+data_publicacao: "2015-06-19"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Fator S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28047"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 28.047
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Banco Fator S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal Valor Econômico, nos dias 13 e 16 de junho de 2015: **"**DECLARAÇÃO DE PROPÓSITO RODRIGO TONON MARCATTI, portador da C.I. RG. nº 30.316.532-SSP-SP e do CPF nº 316.993.858-40 DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de administração no BANCO FATOR S.A. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro. Gerência Técnica em São Paulo. Av. Paulista, nº 1804 - 5º andar - São Paulo-SP - CEP 01310-922.**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.

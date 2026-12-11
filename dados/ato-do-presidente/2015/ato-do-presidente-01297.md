@@ -1,0 +1,28 @@
+---
+id: "ato-do-presidente-1297"
+tipo: "Ato do Presidente"
+numero: "1297"
+titulo: "Ato do Presidente N° 1.297"
+data_publicacao: "2015-09-03"
+orgao: "Banco Central do Brasil"
+ementa: "Declara cessada a liquidação extrajudicial do Banco Morada S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1297"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Ato do Presidente N° 1.297
+
+> **Ementa:** Declara cessada a liquidação extrajudicial do Banco Morada S.A.
+
+O Presidente do Banco Central do Brasil, substituto, no uso das atribuições que lhe confere o art. 12, inciso XV, do Regimento Interno, com fundamento no art. 19, alínea “d”, da Lei nº 6.024, de 13 de março de 1974,
+
+Considerando a decretação da falência da instituição por sentença de 13 de março de 2015, prolatada pelo Juiz de Direito Dr. Luiz Roberto Ayoub, da 1ª Vara Empresarial da Comarca do Rio de Janeiro (RJ), publicada no Diário da Justiça Eletrônico do Estado do Rio de Janeiro de 23 de março de 2015, e a nomeação do Senhor Rubem Pereira da Silva Júnior para exercer o cargo de Administrador Judicial, nos autos do processo nº 0318527-31.2014.8.19.0001,
+
+R E S O L V E :
+
+Art. 1º Fica cessada a liquidação extrajudicial do Banco Morada S.A., CNPJ 43.717.511/0001-31, com sede no Rio de Janeiro (RJ), a que foi submetido pelo Ato do Presidente nº 1.205, de 25 de outubro de 2011, publicado no Diário Oficial da União de 27 de outubro de 2011.
+
+Art. 2º Fica dispensado do encargo de liquidante o Senhor Fernando Augusto Amorim de Magalhães, carteira de identidade nº 02146202-3 IFP/RJ e CPF 036.703.257-00.
+
+Altamir Lopes

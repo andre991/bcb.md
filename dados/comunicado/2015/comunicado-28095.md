@@ -1,0 +1,26 @@
+---
+id: "comunicado-28095"
+tipo: "Comunicado"
+numero: "28095"
+titulo: "Comunicado Nº 28.095"
+data_publicacao: "2015-07-01"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade da AgeRio - Agência Estadual de Fomento."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28095"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 28.095
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade da AgeRio - Agência Estadual de Fomento.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal Jornal do Commercio, nos dias 29 e 30 de junho de 2015. **"DECLARAÇÃO DE PROPÓSITO**
+
+**Henrique Bastos Rocha e CPF n° 026.245.957-40**
+
+**DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargos de administração na Agência de Fomento do Estado do Rio de Janeiro S.A.**
+
+**ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo.**
+
+**BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro (Deorf) Gerência-Técnica no Rio de Janeiro (GTRJA) Avenida Presidente Vargas, 730 – 19º andar, Centro CEP: 20071-900 – Rio de Janeiro – RJ" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.

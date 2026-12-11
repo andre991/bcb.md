@@ -1,0 +1,18 @@
+---
+id: "comunicado-28546"
+tipo: "Comunicado"
+numero: "28546"
+titulo: "Comunicado N° 28.546"
+data_publicacao: "2015-09-29"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do BRB-Banco de Brasília S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28546"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 28.546
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do BRB-Banco de Brasília S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no Jornal de Brasília nos dias 24 e 28 de setembro e no jornal O Tempo nos dias 24 e 25 setembro de 2015 : **"**DECLARAÇÃO DE PROPÓSITO Pedro Meneguetti, portador da Carteira de Identidade nº 11.926.084 – SSP/MG e do CPF/MF: 418.354.846-20; DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de administração no BRB-Banco de Brasília S.A.. ESCLARECE que, eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro - DEORF End: Setor Bancário Sul, Quadra 03, Bloco B - 19° andar 70074-900 - Brasília-DF**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.

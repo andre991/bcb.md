@@ -1,0 +1,18 @@
+---
+id: "comunicado-28113"
+tipo: "Comunicado"
+numero: "28113"
+titulo: "Comunicado Nº 28.113"
+data_publicacao: "2015-07-03"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região do Alto Sertão Paraibano Ltda (Unicred Alto sertão Paraibano)."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28113"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 28.113
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região do Alto Sertão Paraibano Ltda (Unicred Alto sertão Paraibano).
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no Jornal da Paraíba, nos dias 15 e 16 de abril de 2015. **"**DECLARAÇÃO DE PROPÓSITO VALERIA MARIA CAVALCANTE PEREIRA SILVEIRA, CPF: 554.553.104-10. DECLARA, nos termos do art. 6º. Do Regulamento Anexo II à Resolução no. 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de Conselheira de Administração na Cooperativa de Crédito de Livre Admissão da Região do Alto Sertão Paraibano Ltda (Unicred Alto sertão Paraibano). ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro – Deorf. Rua da Aurora, 1.259 – 3º. Andar – Bairro Santo Antonio CEP: 50.040-090 – Recife/PE Sousa/PB, 15 de Abril de 2015**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.

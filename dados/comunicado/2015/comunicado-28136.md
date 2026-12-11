@@ -1,0 +1,18 @@
+---
+id: "comunicado-28136"
+tipo: "Comunicado"
+numero: "28136"
+titulo: "Comunicado Nº 28.136"
+data_publicacao: "2015-07-09"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade da Fair Corretora de Câmbio S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28136"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 28.136
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade da Fair Corretora de Câmbio S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal DCI - Diário Comércio Indústria & Serviços nos dias 04 e 07 de julho de 2015. **"**DECLARAÇÃO DE PROPÓSITO HAMILTON FERNANDO MORENO BERNAL, portador da C.I.R.G. nº 13.392.716-7-SSP-SP e CPF nº 064.292.428-70. DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de administração na FAIR CORRETORA DE CÂMBIO S.A.. ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro Gerência Técnica em São Paulo Av. Paulista, nº 1.804 - 5º andar - São Paulo-SP - CEP 01310-922.**" _ _**Maria Eunice de Oliveira Chefe Substituta do Departamento de Organização do Sistema Financeiro.

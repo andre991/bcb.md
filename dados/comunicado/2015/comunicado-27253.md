@@ -1,0 +1,18 @@
+---
+id: "comunicado-27253"
+tipo: "Comunicado"
+numero: "27253"
+titulo: "Comunicado Nº 27.253"
+data_publicacao: "2015-02-12"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Rabobank International Brasil S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27253"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado Nº 27.253
+
+> **Ementa:** Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Rabobank International Brasil S.A.
+
+Divulgamos, abaixo, o inteiro teor da Declaração de Propósito publicada no jornal Diário Comércio Indústria & Serviços nos dias 10 e 11 de fevereiro de 2015, em atendimento ao disposto na Resolução nº 4.122, de 2 de agosto de 2012, e na Circular nº 3.611, de 31 de outubro de 2012: "DECLARAÇÃO DE PROPÓSITO MARK HENRI WIESSING – CPF: 076.453.128-07 DECLARA, nos termos do art. 6º do Regulamento Anexo II à Resolução nº 4.122, de 2 de agosto de 2012, sua intenção de exercer cargos de administração no BANCO RABOBANK INTERNATIONAL BRASIL S.A., inscrito no CNPJ/MF sob o nº 01.023.570/0001-60 ESCLARECE que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que os declarantes podem, na forma da legislação em vigor, ter direito a vistas do processo respectivo. BANCO CENTRAL DO BRASIL Departamento de Organização do Sistema Financeiro Gerência Técnica em São Paulo II – Deorf/GTSP2 Avenida Paulista 1804 – 5º andar 01310-922 – São Paulo – SP São Paulo (SP), 02 de fevereiro de 2015 MARK HENRI WIESSING” Adalberto Gomes de Rocha Chefe do Departamento de Organização do Sistema Financeiro.

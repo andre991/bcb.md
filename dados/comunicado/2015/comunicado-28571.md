@@ -1,0 +1,18 @@
+---
+id: "comunicado-28571"
+tipo: "Comunicado"
+numero: "28571"
+titulo: "Comunicado N° 28.571"
+data_publicacao: "2015-10-05"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28571"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 28.571
+
+> **Ementa:** Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil.
+
+Conforme previsto na Resolução nº 4.122, de 2 de agosto de 2012, e na Circular nº 3.433, de 3 de fevereiro de 2009, divulgamos o nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil: Processo: 1501610105. Data do despacho: 30.9.2015. Instituição: XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S/A. Ato(s) societário(s): AGE de 31.8.2015. Órgão estatutário: Diretoria. Eleito(s): Fabrício Cunha de Almeida. Processo: 1501606603. Data do despacho: 30.9.2015. Instituição: BNY Mellon Banco S.A. Ato(s)societário(s): AGO/E de 30.4.2015. Órgão estatutário: Diretoria. Eleito(s): Carlos Alberto Saraiva; Marcus Vinicius Mathias Pereira; Patricia Avolio Furtado Mussalan; e Eduardo Adriano Koelle. Processo: 1501609080. Data do despacho: 25.9.2015. Instituição: Bacor Corretora de Câmbio e Valores Mobiliários S.A. Ato(s)societário(s): AGE de 17.7.2015. Órgão estatutário: Diretoria. Eleito(s): Alexandre Lowenkron. Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro

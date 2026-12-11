@@ -1,0 +1,18 @@
+---
+id: "comunicado-28732"
+tipo: "Comunicado"
+numero: "28732"
+titulo: "Comunicado N° 28.732"
+data_publicacao: "2015-11-13"
+orgao: "Banco Central do Brasil"
+ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Bradesco S.A."
+revogada: false
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28732"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Comunicado N° 28.732
+
+> **Ementa:** Divulga Declaração de Propósito de responsabilidade do Banco Bradesco S.A.
+
+Divulgamos, abaixo, inteiro teor da Declaração de Propósito publicada no jornal Valor Econômico, nos dias 12 e 13 de novembro de 2015. **"**Declaração de Propósito Jefferson Ricardo Romon, CPF 009.224.238/30, Declara, nos termos do Artigo 6o do Regulamento Anexo II à Resolução no 4.122, de 2 de agosto de 2012, sua intenção de exercer cargo de Administração no Banco Bradesco S.A., CNPJ no 60.746.948/0001-12. Esclarece que eventuais objeções à presente declaração devem ser comunicadas diretamente ao Banco Central do Brasil, no endereço abaixo, no prazo de quinze dias contados da divulgação, por aquela Autarquia, de comunicado público acerca desta, por meio formal em que os autores estejam devidamente identificados, acompanhado da documentação comprobatória, observado que o declarante pode, na forma da legislação em vigor, ter direito a vistas do processo respectivo. Banco Central do Brasil Departamento de Organização do Sistema Financeiro Gerência Técnica em São Paulo - I Avenida Paulista, 1.804, Térreo, São Paulo, SP. Osasco, SP, 11 de novembro de 2015. a) Jefferson Ricardo Romon.**" _  _**Adalberto Gomes da Rocha Chefe do Departamento de Organização do Sistema Financeiro.
