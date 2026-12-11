@@ -60,7 +60,7 @@ Texto da norma, com negrito, listas e tabelas em Markdown.
 
 | Workflow | Quando | O que faz |
 |---|---|---|
-| **Bot diário do BCB** | todo dia, 9h de Brasília | Baixa as normas dos últimos 10 dias (pega as novas e as que mudaram, como revogações recentes) e grava em `dados/` |
+| **Bot diário do BCB** | todo dia, 9h de Brasília | Baixa as normas dos últimos 10 dias (pega as novas e as que mudaram, como revogações recentes) e grava em `dados/`. Rodando à mão, aceita um período (`de` e `ate`) para baixar de novo normas que falharam |
 | **Carga do histórico do BCB** | a cada 2 horas, até completar | Processa até quatro anos por execução, com um commit por ano, do ano atual para trás, e registra cada ano em [`estado/historico.csv`](estado/historico.csv). Para sozinho depois de 3 anos seguidos sem normas |
 
 Os dois gravam no mesmo branch e nunca rodam ao mesmo tempo.
