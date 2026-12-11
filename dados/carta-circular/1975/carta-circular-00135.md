@@ -1,0 +1,20 @@
+---
+id: "carta-circular-135"
+tipo: "Carta Circular"
+numero: "135"
+titulo: "Carta Circular Nº 135"
+data_publicacao: "1975-07-21"
+orgao: "Banco Central do Brasil"
+ementa: "DISPOE SOBRE O \"PLANO DE RENOVACAO E REVIGORAMENTO DE CAFEZAIS\" PARA A SAFRA DE 1975/1976, USANDO O SISTEMA DE REFINANCIAMENTO NA APLICACAO DOS RECURSOS RELATIVOS AO \"PROGRAMA DE INCENTIVO AO USO DE DEFENSIVOS\" E \"PROGRAMA DE FINANCIAMENTO PARA AQUISICAO DE EQUIPAMENTO DE DEFESA FITOSSANITARIA\"."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=135"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Carta Circular Nº 135
+
+> **Ementa:** DISPOE SOBRE O "PLANO DE RENOVACAO E REVIGORAMENTO DE CAFEZAIS" PARA A SAFRA DE 1975/1976, USANDO O SISTEMA DE REFINANCIAMENTO NA APLICACAO DOS RECURSOS RELATIVOS AO "PROGRAMA DE INCENTIVO AO USO DE DEFENSIVOS" E "PROGRAMA DE FINANCIAMENTO PARA AQUISICAO DE EQUIPAMENTO DE DEFESA FITOSSANITARIA".
+
+> **Situação:** revogada
+
+_Texto não disponível na fonte._

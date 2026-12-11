@@ -1,0 +1,20 @@
+---
+id: "circular-275"
+tipo: "Circular"
+numero: "275"
+titulo: "Circular Nº 275"
+data_publicacao: "1975-11-10"
+orgao: "Banco Central do Brasil"
+ementa: "DEPOSITOS COMPULSORIOS - AJUSTE DO CALCULO DAS APLICACOES PRIORITARIAS PARA EFEITO DE COMPOSICAO DOS DEPOSITOS COMPULSORIOS, RELATIVAMENTE A EMPRESAS DE PRESTACAO DE SERVICOS. SUBSTITUICAO DO MODELO N. 3, ANEXO A CIRCULAR 153, DE 22/01/71."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=275"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Circular Nº 275
+
+> **Ementa:** DEPOSITOS COMPULSORIOS - AJUSTE DO CALCULO DAS APLICACOES PRIORITARIAS PARA EFEITO DE COMPOSICAO DOS DEPOSITOS COMPULSORIOS, RELATIVAMENTE A EMPRESAS DE PRESTACAO DE SERVICOS. SUBSTITUICAO DO MODELO N. 3, ANEXO A CIRCULAR 153, DE 22/01/71.
+
+> **Situação:** revogada
+
+CIRCULAR N. 000275 ------------------ Aos Estabelecimentos Bancários Comunicamos que a Diretoria do Banco Central do Brasil, em sessão realizada em 05.11.75, tendo em vista o que dispõe o item VII da Resolução nº 169, de 22.01.71, e objetivando ajustar o cálculo das "Aplicações Prioritárias" aos critérios e à regulamentação vigentes, decidiu substituir o modelo nº 3, anexo à Circular nº 153, de 22.01.71, pelo demonstrativo que se junta à presente. Anexo. Brasília-DF, 10 de novembro de 1975 Ernesto Albrecht Diretor RESOLUÇÃO Nº 169 ESTABELECIMENTO: Modelo nº 3 SEDE: DEPÓSITOS COMPULSÓRIOS APLICAÇÕES PRIORITÁRIAS Base: Balanço ou Balancete de / / Cr$1.000 _ I - APLICAÇÕES (saldos cfe. balanço/balancete): 2. Realizável 02 - Empréstimos (total) ...................... Cr$ 04 - Outros Créditos 116 - Adiantamentos Sobre Contratos de Câmbio ............................. Cr$ 120 - Títulos e Créditos a Receber ....... Cr$ 122 - Adiantamentos a Depositantes ....... Cr$ 128 - Créditos em Liquidação ............. Cr$ 06 - Valores e Bens 006 - Títulos Federais ................... Cr$ 008 - Títulos Públicos Destinados à Venda Cr$ 020 - Títulos Estaduais .................. Cr$ 030 - Títulos Municipais ................. Cr$ 040 - Ações e Obrigações ................. Cr$ 200 - Equipamentos, Veículos e Afins ..... Cr$ 300 - Imóveis Não Destinados a Uso ....... Cr$  TOTAL (1) ... Cr$ 70% do Total Cr$ II - APLICAÇÕES PRIORITÁRIAS (saldos cfe. balanço/balancete): 2. Realizável 02 - Empréstimos 002 - À Produção Agrícola ................ Cr$ 004 - À Produção Animal .................. Cr$ 006 - À Produção Industrial .............. Cr$ 008 - A Cooperativas de Produção ......... Cr$ 010 - Ao Comércio de Produtos Agrícolas .. Cr$ 012 - Ao Comércio de Produtos de Origem Animal ............................. Cr$ 014 - Ao Comércio de Produtos Industriais Cr$ 016 - Ao Comércio Não Especificado ....... Cr$ 018 - A Atividades Não Especificadas (2) . Cr$ 04 - Outros Créditos 116 - Adiantamentos Sobre Contratos de Câmbio ............................. Cr$ 06 - Valores e Bens 006 - Títulos Federais - 06 - Obrigações do Tesouro Nacional - Tipo Reajustável ........................ Cr$  TOTAL ....... Cr$ (1) - Aos bancos oficiais federais e estaduais permitir-se-á, dessas aplicações, excluir os empréstimos concedidos aos respectivos Governos e suas Autarquias. (2) - Exclusive saldos dos subtítulos "Particulares", identificados pelos códigos 06 e 56.

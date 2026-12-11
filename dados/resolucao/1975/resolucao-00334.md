@@ -1,0 +1,20 @@
+---
+id: "resolucao-334"
+tipo: "Resolução"
+numero: "334"
+titulo: "Resolução Nº 334"
+data_publicacao: "1975-08-05"
+orgao: "Banco Central do Brasil"
+ementa: "Revoga norma referente a imposto de renda."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=334"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 334
+
+> **Ementa:** Revoga norma referente a imposto de renda.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000334 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista o disposto no art. 9º do Decreto-lei nº 1.351, de 24 de outubro de 1974, com a redação que lhe foi dada pelo art. 1º do Decreto-lei nº 1.411, de 31 de julho de 1975, R E S O L V E U: I - Fica revogada a Resolução nº 305, de 24 de outubro de 1974. II - Permanecem em vigor as disposições da Resolução nº 300, de 13 de setembro de 1974. Brasília-DF, 5 de agosto de 1975 Paulo H. Pereira Lira Presidente

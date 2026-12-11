@@ -1,0 +1,20 @@
+---
+id: "resolucao-336"
+tipo: "Resolução"
+numero: "336"
+titulo: "Resolução Nº 336"
+data_publicacao: "1975-08-13"
+orgao: "Banco Central do Brasil"
+ementa: "Autoriza o Banco Central do Brasil a registrar os financiamentos externos a que se refere a Resolução nº 331/1975, item V, alínea \"c\", para os fins que indica."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=336"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 336
+
+> **Ementa:** Autoriza o Banco Central do Brasil a registrar os financiamentos externos a que se refere a Resolução nº 331/1975, item V, alínea "c", para os fins que indica.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000336 ------------------- O BANCO CENTRAL DO BRASIL, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o CONSELHO MONETÁRIO NACIONAL, em sessão realizada nesta data, tendo em vista as disposições do art. 4º, incisos V e XXXI, da mencionada Lei, R E S O L V E U: I - Autorizar o Banco Central do Brasil a registrar os financiamentos externos a que se refere a alínea "c" do item IV da Resolução nº 331, de 16 de julho de 1975, para fins de importação de bens de capital, produtos intermediários, matérias-primas e outros bens e mercadorias, independentemente da qualificação do importador e da destinação da mercadoria. II - Observado o disposto na Resolução nº 152, de 27 de agosto de 1970, o registro no Banco Central do Brasil das operações mencionadas no item anterior dependerá de manifestação da Carteira de Comércio Exterior do Banco do Brasil S.A. (CACEX), no que concerne à similaridade, insuficiência da produção nacional e natureza da importação, ouvidos, quando couber, outros órgãos federais competentes. Brasília-DF, 13 de agosto de 1975 Paulo H. Pereira Lira Presidente
